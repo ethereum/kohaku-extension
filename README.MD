@@ -21,10 +21,14 @@ Demo a pre-built version (March 2026) of the Kohaku Wallet on sepolia testnet.
 
 3. Select `Developer mode` in the upper right corner then click `Load unpacked` and select the `webkit-dev` folder to load the Kohaku Wallet Demo
 
+> **Note**: This build predates the Railgun SDK integration ([#246](https://github.com/ethereum/kohaku-extension/pull/246), July 2026). Its Railgun sync is not the one on `main`, and it may never load the Railgun private balance ([#259](https://github.com/ethereum/kohaku-extension/issues/259)). To try the current code, build it yourself as described in [Develop](#develop).
+
 
 ## Develop
 
 Here are the steps to build and run the kohaku extension yourself:
+
+You need Node.js 22 (`>=22.12.0 <23`, see `.nvmrc`) and Yarn 1.
 
 1. **Clone this repository**: Run `git clone <repo-url>`. Then enter the repo's root directory.
 
